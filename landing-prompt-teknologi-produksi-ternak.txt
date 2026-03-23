@@ -1,0 +1,17 @@
+Create a modern, single-page landing page for a photography website.
+The overall visual style should be retro — commit fully to this aesthetic in layout, typography, and color palette.
+The business/project name is "TEKNOLOGI PRODUKSI TERNAK".
+
+Design requirements:
+- Responsive layout that works on mobile and desktop
+- A compelling hero section with a clear call-to-action
+- Well-structured content sections (features, about, testimonials, or similar)
+- Consistent typography with a distinctive font pairing
+- A cohesive color scheme that matches the retro mood
+- Smooth scroll behavior and subtle animations
+- A footer with contact info or social links
+
+Include these sections/features:
+- Contact Form
+
+Output a single HTML file with embedded CSS and minimal JavaScript. Use Google Fonts for typography. Make it production-ready and visually striking.
